@@ -1,14 +1,42 @@
+   <style>
+      .carousel-inner .overlay {
+         background: rgba(245, 238, 238, 0.8); /* giảm opacity xuống 0.25 thay vì 0.5 */
+      }
+   </style>
+      <style>
+         .card.card-list {
+            width: 340px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10px;   
+         }
+         @media (max-width: 350px) {
+            .card.card-list, .scrap-img-wrap {
+               width: 100% !important;
+               min-width: 0;
+               top: -10px;
+            }
+         }
+      </style>
+                  <div class="overlay"></div>
+                  <div class="overlay"></div>
+                  <div class="overlay"></div>   
+                  <div class="overlay"></div>
+                  <div class="overlay"></div>
+                  <div class="overlay"></div>   
 <!DOCTYPE html>
 <html lang="en">
    
 
 <head>
+   <!-- Google Fonts: Barlow -->
+   <link href="https://fonts.googleapis.com/css?family=Barlow:400,500,600,700&display=swap" rel="stylesheet">
       <!-- Global site tag (gtag.js) - Google Analytics -->
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta name="description" content="Webartinfo">
       <meta name="author" content="Webartinfo">
-      <title>Manland - Bootstrap Light Real Estate HTML Template</title>
+      <title>LUCAS - Thu gom phế liệu online</title>
       <!-- Favicon Icon -->
       <link rel="icon" type="image/png" href="img/favicon.png">
       <!-- Bootstrap core CSS -->
@@ -20,6 +48,11 @@
       <link href="vendor/select2/css/select2.min.css" rel="stylesheet" />
       <!-- Custom styles for this template -->
       <link href="css/style.css" rel="stylesheet">
+      <style>
+         body, html, input, button, select, textarea {
+            font-family: 'Barlow', Arial, Helvetica, sans-serif !important;
+         }
+      </style>
    </head>
    <body>
       <!-- Navbar -->
@@ -41,38 +74,21 @@
                         Home
                         </a>
                      </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
-                           aria-haspopup="true" aria-expanded="false">
-                        Properties
+                     <li class="nav-item">
+                        <a class="nav-link" href="properties-grid.html">
+                        Bài đăng
                         </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="properties-grid.html">Properties Grid</a>
-                           <a class="dropdown-item" href="properties-list.html">Properties List</a>
-                           <a class="dropdown-item" href="property-single-slider.html">Property Single Slider</a>
-                           <a class="dropdown-item" href="property-single-gallery.html">Property Single Gallery</a>
-                        </div>
                      </li>
                      <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
                            aria-haspopup="true" aria-expanded="false">
-                        Agency
+                        Hồ sơ
                         </a>
                         <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="agency-list.html">Agency List</a>
-                           <a class="dropdown-item" href="agency-profile.html">Agency Profile</a>
-                           <a class="dropdown-item" href="agents.html">Agents</a>
-                           <a class="dropdown-item" href="agent-profile.html">Agent Profile</a>
-                        </div>
-                     </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
-                           aria-haspopup="true" aria-expanded="false">
-                        Blog
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="blog.html">Blog</a>
-                           <a class="dropdown-item" href="blog-single.html">Blog Single</a>
+                           <a class="dropdown-item" href="agency-list.html">Danh sách đơn vị thu mua</a>
+                           <a class="dropdown-item" href="agency-profile.html">Hồ sơ đơn vị thu mua</a>
+                           <a class="dropdown-item" href="agents.html">Danh sách doanh nghiệp</a>
+                           <a class="dropdown-item" href="agent-profile.html">Hồ sơ doanh nghiệp</a>
                         </div>
                      </li>
                      <li class="nav-item dropdown">
@@ -124,11 +140,11 @@
                <li data-target="#siteslider" data-slide-to="1"></li>
             </ol>
             <div class="carousel-inner" role="listbox">
-               <div class="carousel-item active" style="background-image: url('img/slider/1.jpg')">
+               <div class="carousel-item active" style="background-image: url('img/background/anh3.jpg')">
                   <div class="overlay"></div>
                </div>
-               <div class="carousel-item" style="background-image: url('img/slider/2.jpg')">
-                  <div class="overlay"></div>
+               <div class="carousel-item" style="background-image: url('img/background/anh4.jpg')">
+                  <div class="overlay"></div>   
                </div>
             </div>
             <a class="carousel-control-prev" href="#siteslider" role="button" data-slide="prev">
@@ -146,7 +162,7 @@
                   <h6 class="subtitle mb-1 mt-0 text-shadow text-dark">Uncover the best offers on the real estate
                      market.
                   </h6>
-                  <h1 class="display-4 mt-0 font-weight-bold text-shadow">Let us guide you home
+                  <h1 class="display-4 mt-0 font-weight-bold text-shadow">Biến phế liệu thành giá trị
                   </h1>
                </div>
                <form>
@@ -154,65 +170,77 @@
                      <div class="col-md-4">
                         <div class="input-group">
                            <div class="input-group-addon"><i class="mdi mdi-map-marker-multiple"></i></div>
-                           <input class="form-control" placeholder="Enter Location, Project or Landmark" type="text">
+                           <input class="form-control" placeholder="Enter Location or Categories" type="text">
                         </div>
                      </div>
                      <div class="col-md-3">
                         <div class="input-group">
                            <div class="input-group-addon"><i class="mdi mdi-google-maps"></i></div>
-                           <select class="form-control select2 no-radius">
-                              <option value="">Locations</option>
-                              <option value="AL">Alabama</option>
-                              <option value="AK">Alaska</option>
-                              <option value="AZ">Arizona</option>
-                              <option value="AR">Arkansas</option>
-                              <option value="CA">California</option>
-                              <option value="CO">Colorado</option>
-                              <option value="CT">Connecticut</option>
-                              <option value="DE">Delaware</option>
-                              <option value="DC">District Of Columbia</option>
-                              <option value="FL">Florida</option>
-                              <option value="GA">Georgia</option>
-                              <option value="HI">Hawaii</option>
-                              <option value="ID">Idaho</option>
-                              <option value="IL">Illinois</option>
-                              <option value="IN">Indiana</option>
-                              <option value="IA">Iowa</option>
-                              <option value="KS">Kansas</option>
-                              <option value="KY">Kentucky</option>
-                              <option value="LA">Louisiana</option>
-                              <option value="ME">Maine</option>
-                              <option value="MD">Maryland</option>
-                              <option value="MA">Massachusetts</option>
-                              <option value="MI">Michigan</option>
-                              <option value="MN">Minnesota</option>
-                              <option value="MS">Mississippi</option>
-                              <option value="MO">Missouri</option>
-                              <option value="MT">Montana</option>
-                              <option value="NE">Nebraska</option>
-                              <option value="NV">Nevada</option>
-                              <option value="NH">New Hampshire</option>
-                              <option value="NJ">New Jersey</option>
-                              <option value="NM">New Mexico</option>
-                              <option value="NY">New York</option>
-                              <option value="NC">North Carolina</option>
-                              <option value="ND">North Dakota</option>
-                              <option value="OH">Ohio</option>
-                              <option value="OK">Oklahoma</option>
-                              <option value="OR">Oregon</option>
-                              <option value="PA">Pennsylvania</option>
-                              <option value="RI">Rhode Island</option>
-                              <option value="SC">South Carolina</option>
-                              <option value="SD">South Dakota</option>
-                              <option value="TN">Tennessee</option>
-                              <option value="TX">Texas</option>
-                              <option value="UT">Utah</option>
-                              <option value="VT">Vermont</option>
-                              <option value="VA">Virginia</option>
-                              <option value="WA">Washington</option>
-                              <option value="WV">West Virginia</option>
-                              <option value="WI">Wisconsin</option>
-                              <option value="WY">Wyoming</option>
+                           <select class="form-control select2 no-radius" id="district-select">
+                              <option value="">Chọn Tỉnh/Thành phố</option>
+                              <option>An Giang</option>
+                              <option>Bà Rịa - Vũng Tàu</option>
+                              <option>Bắc Giang</option>
+                              <option>Bắc Kạn</option>
+                              <option>Bạc Liêu</option>
+                              <option>Bắc Ninh</option>
+                              <option>Bến Tre</option>
+                              <option>Bình Định</option>
+                              <option>Bình Dương</option>
+                              <option>Bình Phước</option>
+                              <option>Bình Thuận</option>
+                              <option>Cà Mau</option>
+                              <option>Cần Thơ</option>
+                              <option>Cao Bằng</option>
+                              <option>Đà Nẵng</option>
+                              <option>Đắk Lắk</option>
+                              <option>Đắk Nông</option>
+                              <option>Điện Biên</option>
+                              <option>Đồng Nai</option>
+                              <option>Đồng Tháp</option>
+                              <option>Gia Lai</option>
+                              <option>Hà Giang</option>
+                              <option>Hà Nam</option>
+                              <option>Hà Nội</option>
+                              <option>Hà Tĩnh</option>
+                              <option>Hải Dương</option>
+                              <option>Hải Phòng</option>
+                              <option>Hậu Giang</option>
+                              <option>Hòa Bình</option>
+                              <option>Hưng Yên</option>
+                              <option>Khánh Hòa</option>
+                              <option>Kiên Giang</option>
+                              <option>Kon Tum</option>
+                              <option>Lai Châu</option>
+                              <option>Lâm Đồng</option>
+                              <option>Lạng Sơn</option>
+                              <option>Lào Cai</option>
+                              <option>Long An</option>
+                              <option>Nam Định</option>
+                              <option>Nghệ An</option>
+                              <option>Ninh Bình</option>
+                              <option>Ninh Thuận</option>
+                              <option>Phú Thọ</option>
+                              <option>Phú Yên</option>
+                              <option>Quảng Bình</option>
+                              <option>Quảng Nam</option>
+                              <option>Quảng Ngãi</option>
+                              <option>Quảng Ninh</option>
+                              <option>Quảng Trị</option>
+                              <option>Sóc Trăng</option>
+                              <option>Sơn La</option>
+                              <option>Tây Ninh</option>
+                              <option>Thái Bình</option>
+                              <option>Thái Nguyên</option>
+                              <option>Thanh Hóa</option>
+                              <option>Thừa Thiên Huế</option>
+                              <option>Tiền Giang</option>
+                              <option>TP Hồ Chí Minh</option>
+                              <option>Trà Vinh</option>
+                              <option>Tuyên Quang</option>
+                              <option>Vĩnh Long</option>
+                              <option>Vĩnh Phúc</option>
+                              <option>Yên Bái</option>
                            </select>
                         </div>
                      </div>
@@ -220,15 +248,24 @@
                         <div class="input-group">
                            <div class="input-group-addon"><i class="mdi mdi-security-home"></i></div>
                            <select class="form-control select2 no-radius">
-                              <option value="">Property Type</option>
-                              <option value="">House/Villa</option>
-                              <option value="">Flat</option>
-                              <option value="">Plot/Land</option>
-                              <option value="">Office Space</option>
-                              <option value="">Shop/Showroom</option>
-                              <option value="">Commercial Land</option>
-                              <option value="">Warehouse/ Godown</option>
-                              <option value="">Industrial Building</option>
+                              <option value="">DANH MỤC PHẾ LIỆU</option>
+                              <option value="">Sắt</option>
+                              <option value="">Đồng</option>
+                              <option value="">Nhôm</option>
+                              <option value="">Chì</option>
+                              <option value="">Kẽm</option>
+                              <option value="">Inox</option>
+                              <option value="">Thép</option>
+                              <option value="">Hợp kim</option>
+                              <option value="">Thùng phi</option>
+                              <option value="">Gang</option>
+                              <option value="">Điện tử</option>
+                              <option value="">Niken</option>
+                              <option value="">Nhựa</option>
+                              <option value="">Giấy</option>
+                              <option value="">Cao su</option>
+                              <option value="">Thủy tinh</option>
+                              <option value="">Khác</option>
                            </select>
                         </div>
                      </div>
@@ -240,22 +277,116 @@
             </div>
          </div>
       </section>
+   <style>
+      .custom-dropdown {
+         position: relative;
+         width: 100%;
+         display: flex;
+      }
+      .dropdown-selected {
+         background: #fff;
+         border: 1px solid #ddd;
+         padding: 8px 16px;
+         cursor: pointer;
+         border-radius: 4px;
+         width: 100%;
+         text-align: left;
+         outline: none;
+      }
+      .dropdown-list {
+         display: none;
+         position: absolute;
+         left: 0;
+         top: 100%;
+         background: #fff;
+         border: 1px solid #ddd;
+         padding: 0;
+         margin: 0;
+         list-style: none;
+         min-width: 100%;
+         z-index: 1000;
+         border-radius: 4px;
+         box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      }
+      .dropdown-list li {
+         padding: 8px 16px;
+         cursor: pointer;
+         position: relative;
+         background: #fff;
+         white-space: nowrap;
+      }
+      .dropdown-list li:hover {
+         background: #f2f2f2;
+      }
+      .has-submenu > .dropdown-submenu {
+         display: none;
+         position: absolute;
+         left: 100%;
+         top: 0;
+         background: #fff;
+         border: 1px solid #ddd;
+         min-width: 180px;
+         border-radius: 4px;
+         z-index: 1001;
+         box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      }
+      .has-submenu:hover > .dropdown-submenu {
+         display: block;
+      }
+      .dropdown-submenu li {
+         padding: 8px 16px;
+         white-space: nowrap;
+      }
+      .dropdown-list li.has-submenu:after {
+         content: '\25B6';
+         position: absolute;
+         right: 10px;
+      }
+      .custom-dropdown.open .dropdown-list {
+         display: block;
+      }
+   </style>
+   <script>
+      // Custom dropdown logic for DANH MỤC PHẾ LIỆU
+      const wasteDropdown = document.getElementById('waste-dropdown');
+      const wasteSelected = document.getElementById('waste-selected');
+      const wasteList = document.getElementById('waste-list');
+      const wasteInput = document.getElementById('waste-category');
+      
+      wasteSelected.addEventListener('click', function(e) {
+         wasteDropdown.classList.toggle('open');
+      });
+      document.addEventListener('click', function(e) {
+         if (!wasteDropdown.contains(e.target)) {
+            wasteDropdown.classList.remove('open');
+         }
+      });
+      // Chọn mục chính hoặc mục con
+      wasteList.addEventListener('click', function(e) {
+         if (e.target.tagName === 'LI' && !e.target.classList.contains('has-submenu')) {
+            wasteSelected.textContent = e.target.textContent;
+            wasteInput.value = e.target.textContent;
+            wasteDropdown.classList.remove('open');
+            e.stopPropagation();
+         }
+      });
+   </script>
       <!-- End Main Slider With Form -->
       <!-- Properties by City -->
       <section class="section-padding bg-white">
          <div class="section-title text-center mb-5">
-            <h2>Property By City</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            <h2>Thu gom phế liệu theo thành phố</h2>
+            <p>Chọn thành phố gần bạn để tìm điểm thu gom phế liệu uy tín.</p>
          </div>
          <div class="container">
             <div class="row">
                <div class="col-lg-3">
                   <div class="card bg-dark text-white card-overlay">
                      <a href="#">
-                        <img class="card-img" src="img/overlay/1.png" alt="Card image">
+                        <img class="card-img" src="img/city/Hanoi.png" alt="Card image">
                         <div class="card-img-overlay">
-                           <h3 class="card-title text-white">New York</h3>
-                           <p class="card-text text-white">16 Properties</p>
+                           <h3 class="card-title text-white">Hà Nội</h3>
+                           <p class="card-text text-white">20 điểm thu gom</p>
                         </div>
                      </a>
                   </div>
@@ -263,10 +394,10 @@
                <div class="col-lg-3">
                   <div class="card bg-dark text-white card-overlay">
                      <a href="#">
-                        <img class="card-img" src="img/overlay/2.png" alt="Card image">
+                        <img class="card-img" src="img/city/DaNang.jpg" alt="Card image">
                         <div class="card-img-overlay">
-                           <h3 class="card-title text-white">Los Angeles</h3>
-                           <p class="card-text text-white">265 Properties</p>
+                           <h3 class="card-title text-white">Đà Nẵng</h3>
+                           <p class="card-text text-white">15 Properties</p>
                         </div>
                      </a>
                   </div>
@@ -274,10 +405,10 @@
                <div class="col-lg-3">
                   <div class="card bg-dark text-white card-overlay">
                      <a href="#">
-                        <img class="card-img" src="img/overlay/3.png" alt="Card image">
+                        <img class="card-img" src="img/city/Binh_Dinh.jpg" alt="Card image">
                         <div class="card-img-overlay">
-                           <h3 class="card-title text-white">Chicago</h3>
-                           <p class="card-text text-white">620 Properties</p>
+                           <h3 class="card-title text-white">Bình Định</h3>
+                           <p class="card-text text-white">10 Properties</p>
                         </div>
                      </a>
                      .
@@ -286,10 +417,10 @@
                <div class="col-lg-3">
                   <div class="card bg-dark text-white card-overlay">
                      <a href="#">
-                        <img class="card-img" src="img/overlay/4.png" alt="Card image">
+                        <img class="card-img" src="img/city/TPHCM.jpg" alt="Card image">
                         <div class="card-img-overlay">
-                           <h3 class="card-title text-white">Philadelphia</h3>
-                           <p class="card-text text-white">28 Properties</p>
+                           <h3 class="card-title text-white">TP.HCM</h3>
+                           <p class="card-text text-white">50 điểm thu gom</p>
                         </div>
                      </a>
                   </div>
@@ -301,37 +432,23 @@
       <!-- Properties List -->
       <section class="section-padding">
          <div class="section-title text-center mb-5">
-            <h2>Latest Properties</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            <h2>Bảng Giá Phế Liệu Mới Nhất</h2>
+            <p>Cập nhật giá thu mua phế liệu hôm nay, chính xác và nhanh chóng.</p>
          </div>
          <div class="container">
             <div class="row">
                <div class="col-lg-4 col-md-4">
                   <div class="card card-list">
                      <a href="#">
-                        <span class="badge badge-success">For Sale</span>
-                        <img class="card-img-top" src="img/list/1.png" alt="Card image cap">
-                        <div class="card-body">
-                           <h5 class="card-title">House in Kent Street</h5>
-                           <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> 127 Kent
-                              Sreet, Sydny, NEW 2000
-                           </h6>
-                           <div class="review-block-rate">
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <span class="badge-pill badge-success ml-2">3.2</span>
+                        <div class="scrap-img-wrap"><img class="card-img-top" src="img/scrap/Đồng.jpg" alt="Đồng"></div>
+                        <div class="card-body text-center">
+                           <h5 class="card-title mb-2">Đồng</h5>
+                           <div class="scrap-price-block mb-2">
+                              <span class="scrap-price text-success font-weight-bold">$130,000 <span class="text-muted">/ tấn</span></span>
                            </div>
-                           <h2 class="text-success mb-0 mt-3">
-                              $130,000 <small>/month</small>
-                           </h2>
-                        </div>
-                        <div class="card-footer">
-                           <span><i class="mdi mdi-sofa"></i> Beds : <strong>3</strong></span>
-                           <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>2</strong></span>
-                           <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>587 sq ft</strong></span>
+                           <div class="scrap-change-block">
+                              <span class="scrap-change text-success"><i class="mdi mdi-arrow-up-bold"></i> +1.2%</span>
+                           </div>
                         </div>
                      </a>
                   </div>
@@ -339,29 +456,15 @@
                <div class="col-lg-4 col-md-4">
                   <div class="card card-list">
                      <a href="#">
-                        <span class="badge badge-secondary">For Rent</span>
-                        <img class="card-img-top" src="img/list/2.png" alt="Card image cap">
-                        <div class="card-body">
-                           <h5 class="card-title">Family House in Hudson</h5>
-                           <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> Hoboken, NJ,
-                              USA
-                           </h6>
-                           <div class="review-block-rate">
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <span class="badge-pill badge-success ml-2">3.2</span>
+                        <div class="scrap-img-wrap"><img class="card-img-top" src="img/scrap/Nhôm.jpg" alt="Nhôm"></div>
+                        <div class="card-body text-center">
+                           <h5 class="card-title mb-2">Nhôm</h5>
+                           <div class="scrap-price-block mb-2">
+                              <span class="scrap-price text-success font-weight-bold">$127,000 <span class="text-muted">/ tấn</span></span>
                            </div>
-                           <h2 class="text-success mb-0 mt-3">
-                              $127,000 <small>/month</small>
-                           </h2>
-                        </div>
-                        <div class="card-footer">
-                           <span><i class="mdi mdi-sofa"></i> Beds : <strong>5</strong></span>
-                           <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>3</strong></span>
-                           <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>300 sq ft</strong></span>
+                           <div class="scrap-change-block">
+                              <span class="scrap-change text-danger"><i class="mdi mdi-arrow-down-bold"></i> -0.8%</span>
+                           </div>
                         </div>
                      </a>
                   </div>
@@ -369,29 +472,15 @@
                <div class="col-lg-4 col-md-4">
                   <div class="card card-list">
                      <a href="#">
-                        <span class="badge badge-success">For Sale</span>
-                        <img class="card-img-top" src="img/list/3.png" alt="Card image cap">
-                        <div class="card-body">
-                           <h5 class="card-title">Loft Above The City</h5>
-                           <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> Hope Street
-                              (Stop P), London SW11, UK
-                           </h6>
-                           <div class="review-block-rate">
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <span class="badge-pill badge-success ml-2">3.2</span>
+                        <div class="scrap-img-wrap"><img class="card-img-top" src="img/scrap/Chì.jpg" alt="Chì"></div>
+                        <div class="card-body text-center">
+                           <h5 class="card-title mb-2">Chì</h5>
+                           <div class="scrap-price-block mb-2">
+                              <span class="scrap-price text-success font-weight-bold">$55,000 <span class="text-muted">/ tấn</span></span>
                            </div>
-                           <h2 class="text-success mb-0 mt-3">
-                              $55,000 <small>/month</small>
-                           </h2>
-                        </div>
-                        <div class="card-footer">
-                           <span><i class="mdi mdi-sofa"></i> Beds : <strong>2</strong></span>
-                           <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>1</strong></span>
-                           <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>100 sq ft</strong></span>
+                           <div class="scrap-change-block">
+                              <span class="scrap-change text-success"><i class="mdi mdi-arrow-up-bold"></i> +0.5%</span>
+                           </div>
                         </div>
                      </a>
                   </div>
@@ -401,29 +490,15 @@
                <div class="col-lg-4 col-md-4">
                   <div class="card card-list">
                      <a href="#">
-                        <span class="badge badge-danger">For Sale</span>
-                        <img class="card-img-top" src="img/list/4.png" alt="Card image cap">
-                        <div class="card-body">
-                           <h5 class="card-title">Store Space Greenville</h5>
-                           <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> 250-260 3rd
-                              St, Hoboken, NJ 07030, USA
-                           </h6>
-                           <div class="review-block-rate">
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <span class="badge-pill badge-success ml-2">3.2</span>
+                        <div class="scrap-img-wrap"><img class="card-img-top" src="img/scrap/Kẽm.jpg" alt="Kẽm"></div>
+                        <div class="card-body text-center">
+                           <h5 class="card-title mb-2">Kẽm</h5>
+                           <div class="scrap-price-block mb-2">
+                              <span class="scrap-price text-success font-weight-bold">$25,000 <span class="text-muted">/ tấn</span></span>
                            </div>
-                           <h2 class="text-success mb-0 mt-3">
-                              $25,000 <small>/month</small>
-                           </h2>
-                        </div>
-                        <div class="card-footer">
-                           <span><i class="mdi mdi-sofa"></i> Beds : <strong>6</strong></span>
-                           <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>4</strong></span>
-                           <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>987 sq ft</strong></span>
+                           <div class="scrap-change-block">
+                              <span class="scrap-change text-danger"><i class="mdi mdi-arrow-down-bold"></i> -2.1%</span>
+                           </div>
                         </div>
                      </a>
                   </div>
@@ -431,28 +506,15 @@
                <div class="col-lg-4 col-md-4">
                   <div class="card card-list">
                      <a href="#">
-                        <span class="badge badge-warning">For Rent</span>
-                        <img class="card-img-top" src="img/list/5.png" alt="Card image cap">
-                        <div class="card-body">
-                           <h5 class="card-title">Villa in Melbourne</h5>
-                           <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> NJ 07305, USA
-                           </h6>
-                           <div class="review-block-rate">
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <span class="badge-pill badge-success ml-2">3.2</span>
+                        <div class="scrap-img-wrap"><img class="card-img-top" src="img/scrap/Sắt.jpg" alt="Sắt"></div>
+                        <div class="card-body text-center">
+                           <h5 class="card-title mb-2">Sắt</h5>
+                           <div class="scrap-price-block mb-2">
+                              <span class="scrap-price text-success font-weight-bold">$12,000 <span class="text-muted">/ tấn</span></span>
                            </div>
-                           <h2 class="text-success mb-0 mt-3">
-                              $12,000 <small>/month</small>
-                           </h2>
-                        </div>
-                        <div class="card-footer">
-                           <span><i class="mdi mdi-sofa"></i> Beds : <strong>8</strong></span>
-                           <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>4</strong></span>
-                           <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>120 sq ft</strong></span>
+                           <div class="scrap-change-block">
+                              <span class="scrap-change text-success"><i class="mdi mdi-arrow-up-bold"></i> +0.3%</span>
+                           </div>
                         </div>
                      </a>
                   </div>
@@ -460,30 +522,48 @@
                <div class="col-lg-4 col-md-4">
                   <div class="card card-list">
                      <a href="#">
-                        <span class="badge badge-info">For Rent</span>
-                        <img class="card-img-top" src="img/list/6.png" alt="Card image cap">
-                        <div class="card-body">
-                           <h5 class="card-title">Villa on Hollywood Boulev</h5>
-                           <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> The Village,
-                              Jersey City, NJ 07302, USA
-                           </h6>
-                           <div class="review-block-rate">
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <i class="mdi mdi-star-outline"></i>
-                              <span class="badge-pill badge-success ml-2">3.2</span>
+                        <div class="scrap-img-wrap"><img class="card-img-top" src="img/scrap/Niken.jpg" alt="Niken"></div>
+                        <div class="card-body text-center">
+                           <h5 class="card-title mb-2">Niken</h5>
+                           <div class="scrap-price-block mb-2">
+                              <span class="scrap-price text-success font-weight-bold">$356,000 <span class="text-muted">/ tấn</span></span>
                            </div>
-                           <h2 class="text-success mb-0 mt-3">
-                              $356, 000 <small>/month</small>
-                           </h2>
+                           <div class="scrap-change-block">
+                              <span class="scrap-change text-danger"><i class="mdi mdi-arrow-down-bold"></i> -1.5%</span>
+                           </div>
                         </div>
-                        <div class="card-footer">
-                           <span><i class="mdi mdi-sofa"></i> Beds : <strong>1</strong></span>
-                           <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>3</strong></span>
-                           <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>187 sq ft</strong></span>
-                        </div>
+      <style>
+         .scrap-img-wrap {
+            width: 311px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px auto;
+            overflow: hidden;
+            border-radius: 10px;
+            background: #f8f9fa;
+         }
+         .scrap-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+         }
+         .scrap-price {
+            font-size: 1.3rem;
+         }
+         .scrap-change {
+            font-size: 1.1rem;
+            font-weight: 500;
+         }
+         .scrap-change.text-success {
+            color: #28a745 !important;
+         }
+         .scrap-change.text-danger {
+            color: #dc3545 !important;
+         }
+      </style>
                      </a>
                   </div>
                </div>
@@ -494,14 +574,14 @@
       <!-- Trusted Agents -->
       <section class="section-padding bg-white">
          <div class="section-title text-center mb-5">
-            <h2>Trusted Agents</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+            <h2>Đội ngũ của chúng tôi</h2>
+            <p>Chúng tôi hợp tác lâu dài với các nhà máy luyện kim, công ty tái chế và đại lý thu mua phế liệu trên toàn quốc</p>
          </div>
          <div class="container">
             <div class="row">
                <div class="col-lg-4 col-md-4">
                   <div class="agents-card text-center">
-                     <img class="img-fluid mb-4" src="img/user/1.jpg" alt="">
+                     <img class="img-fluid mb-4" src="img/founder/klinh.jpg" alt="">
                      <p class="mb-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
                         has been.
                      </p>
@@ -536,143 +616,70 @@
       <!-- Plans -->
       <section class="section-padding">
          <div class="section-title text-center mb-5">
-            <h2>Choose a Plans</h2>
-            <p>Upgrade your space for higher rankings, powerful features & more ways<br>to connect with potential
-               customers.
-            </p>
+            <h2>Danh mục phế liệu</h2>
+            <p>Chọn loại phế liệu bạn quan tâm:</p>
          </div>
          <div class="container">
-            <div class="row">
-               <div class="col-md-3">
-                  <div class="card">
-                     <!-- Header -->
-                     <header class="card-header text-center p-5 border-0">
-                        <h4 class="h6 text-danger mb-2">Starter</h4>
-                        <span class="d-block">
-                        <span class="display-4 text-dark font-weight-normal">
-                        <span class="small">$</span>199
-                        </span>
-                        <span class="d-block text-secondary">Per Year</span>
-                        </span>
-                     </header>
-                     <!-- End Header -->
-                     <!-- Content -->
-                     <div class="card-body p-4">
-                        <ul class="list-group list-group-flush mb-4">
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> Community support</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-close-circle-outline text-danger mr-1"></i> 400+ pages</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-close-circle-outline text-danger mr-1"></i> 100+ header variations</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-close-circle-outline text-danger mr-1"></i> 20+ home page options</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-close-circle-outline text-danger mr-1"></i> Priority Support</li>
-                        </ul>
-                        <button type="button" class="btn btn-block btn-light" tabindex="0">Contact Us</button>
-                     </div>
-                     <!-- End Content -->
-                  </div>
-               </div>
-               <div class="col-md-3">
-                  <div class="card">
-                     <!-- Header -->
-                     <header class="card-header text-center p-5 border-0">
-                        <h4 class="h6 text-warning mb-2">Basic</h4>
-                        <span class="d-block">
-                        <span class="display-4 text-dark font-weight-normal">
-                        <span class="small">$</span>399
-                        </span>
-                        <span class="d-block text-secondary">Per Year</span>
-                        </span>
-                     </header>
-                     <!-- End Header -->
-                     <!-- Content -->
-                     <div class="card-body p-4">
-                        <ul class="list-group list-group-flush mb-4">
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> Community support</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> 400+ pages</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> 100+ header variations</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-close-circle-outline text-danger mr-1"></i> 20+ home page options</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-close-circle-outline text-danger mr-1"></i> Priority Support</li>
-                        </ul>
-                        <button type="button" class="btn btn-block btn-light" tabindex="0">Subscribe</button>
-                     </div>
-                     <!-- End Content -->
-                  </div>
-               </div>
-               <div class="col-md-3">
-                  <div class="card">
-                     <!-- Header -->
-                     <header class="card-header text-center p-5 border-0">
-                        <h4 class="h6 text-success mb-2">Company</h4>
-                        <span class="d-block">
-                        <span class="display-4 text-dark font-weight-normal">
-                        <span class="small">$</span>1099
-                        </span>
-                        <span class="d-block text-secondary">Per Year</span>
-                        </span>
-                     </header>
-                     <!-- End Header -->
-                     <!-- Content -->
-                     <div class="card-body p-4">
-                        <ul class="list-group list-group-flush mb-4">
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> Community support</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> 400+ pages</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> 100+ header variations</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> 20+ home page options</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-close-circle-outline text-danger mr-1"></i> riority Support</li>
-                        </ul>
-                        <button type="button" class="btn btn-block btn-light" tabindex="0">Subscribe</button>
-                     </div>
-                     <!-- End Content -->
-                  </div>
-               </div>
-               <div class="col-md-3">
-                  <div class="card">
-                     <!-- Header -->
-                     <header class="card-header text-center p-5 border-0">
-                        <h4 class="h6 text-danger mb-2">Enterprise</h4>
-                        <span class="d-block">
-                        <span class="display-4 text-dark font-weight-normal">
-                        Help
-                        </span>
-                        <span class="d-block text-secondary font-size-1">no user limit</span>
-                        </span>
-                     </header>
-                     <!-- End Header -->
-                     <!-- Content -->
-                     <div class="card-body p-4">
-                        <ul class="list-group list-group-flush mb-4">
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> Community support</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> 400+ pages</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> 100+ header variations</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> 20+ home page options</li>
-                           <li class="list-group-item py-2 px-0 border-0"><i
-                              class="mdi mdi-check-circle-outline text-success mr-1"></i> riority Support</li>
-                        </ul>
-                        <button type="button" class="btn btn-block btn-primary" tabindex="0">Contact Us</button>
-                     </div>
-                     <!-- End Content -->
+            <div class="row justify-content-center">
+               <div class="col-12">
+                  <div class="scrap-materials-grid">
+                     <button class="scrap-btn">Sắt</button>
+                     <button class="scrap-btn">Đồng</button>
+                     <button class="scrap-btn">Nhôm</button>
+                     <button class="scrap-btn">Chì</button>
+                     <button class="scrap-btn">Kẽm</button>
+                     <button class="scrap-btn">Inox</button>
+                     <button class="scrap-btn">Thép</button>
+                     <button class="scrap-btn">Hợp kim</button>
+                     <button class="scrap-btn">Gang</button>
+                     <button class="scrap-btn">Điện tử</button>
+                     <button class="scrap-btn">Niken</button>
+                     <button class="scrap-btn">Nhựa</button>
+                     <button class="scrap-btn">Giấy</button>
+                     <button class="scrap-btn">Cao su</button>
+                     <button class="scrap-btn">Thủy tinh</button>
+                     <button class="scrap-btn">Khác</button>
                   </div>
                </div>
             </div>
          </div>
+      <style>
+         .scrap-materials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            margin-bottom: 32px;
+         }
+         .scrap-btn {
+            width: 100%;
+            padding: 24px 0;
+            background: #fff;
+            border: 1.5px solid #c7d3f7;
+            border-radius: 12px;
+            font-size: 1.15rem;
+            font-weight: 500;
+            color: #222;
+            transition: box-shadow 0.2s, border-color 0.2s, background 0.2s;
+            box-shadow: 0 1px 4px rgba(60,80,180,0.04);
+            cursor: pointer;
+            text-align: center;
+         }
+         .scrap-btn:hover, .scrap-btn:focus {
+            border-color: #1976d2;
+            background: #f4f8ff;
+            box-shadow: 0 2px 8px rgba(25,118,210,0.10);
+            color: #1976d2;
+         }
+         @media (max-width: 600px) {
+            .scrap-materials-grid {
+               grid-template-columns: 1fr;
+            }
+            .scrap-btn {
+               font-size: 1rem;
+               padding: 18px 0;
+            }
+         }
+      </style>
       </section>
       <!-- End Plans -->
       <!-- Blog -->

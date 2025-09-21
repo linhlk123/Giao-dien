@@ -3,6 +3,13 @@
    
 
 <head>
+   <!-- Google Fonts: Barlow -->
+   <link href="https://fonts.googleapis.com/css?family=Barlow:400,500,600,700&display=swap" rel="stylesheet">
+      <style>
+         body, html {
+            font-family: 'Barlow', Arial, Helvetica, sans-serif !important;
+         }
+      </style>
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta name="description" content="Webartinfo">
@@ -38,35 +45,18 @@
                         Home
                         </a>
                      </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        Properties
+                     <li class="nav-item">
+                        <a class="nav-link" href="properties-grid.html">
+                        Bài đăng
                         </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="properties-grid.html">Properties Grid</a>
-                           <a class="dropdown-item" href="properties-list.html">Properties List</a>
-                           <a class="dropdown-item" href="property-single-slider.html">Property Single Slider</a>
-                           <a class="dropdown-item" href="property-single-gallery.html">Property Single Gallery</a>
-                        </div>
                      </li>
                      <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        Agency
+                        Hồ sơ
                         </a>
                         <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
                            <a class="dropdown-item" href="agency-list.html">Agency List</a>
                            <a class="dropdown-item" href="agency-profile.html">Agency Profile</a>
-                           <a class="dropdown-item" href="agents.html">Agents</a>
-                           <a class="dropdown-item" href="agent-profile.html">Agent Profile</a>
-                        </div>
-                     </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        Blog
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="blog.html">Blog</a>
-                           <a class="dropdown-item" href="blog-single.html">Blog Single</a>
                         </div>
                      </li>
                      <li class="nav-item dropdown">
@@ -137,130 +127,82 @@
                <h1 class="text-center mb-5">Find Your Favorite Property</h1>
                <form>
                   <div class="row no-gutters">
-                     <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+                     <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
                         <div class="input-group">
                            <div class="input-group-addon"><i class="mdi mdi-map-marker-multiple"></i></div>
                            <select class="form-control select2" name="location">
-                              <option disabled="" selected="">Any Location</option>
-                              <option>Australia</option>
-                              <option>Brazil</option>
-                              <option>Cambodia</option>
-                              <option>Dominica</option>
-                              <option>France</option>
-                              <option>Guyana</option>
-                              <option>Hong Kong</option>
-                              <option>Ireland</option>
-                              <option>Japan</option>
-                              <option>Malaysia</option>
-                              <option>Nepal</option>
-                              <option>Oman</option>
-                              <option>Peru</option>
+                              <option disabled="" selected="">Chọn Tỉnh/Thành phố</option>
+                              <option>Hà Nội</option>
+                              <option>TP.Hồ Chí Minh</option>
+                              <option>Đà Nẵng</option>
+                              <option>Hải Phòng</option>
+                              <option>Cần Thơ</option>
+                              <option>Bình Dương</option>
+                              <option>Đồng Nai</option>
+                              <option>Khánh Hòa</option>
+                              <option>Hải Dương</option>
+                              <option>Long An</option>
+                              <option>Quảng Ninh</option>
+                              <option>Thanh Hóa</option>
+                              <option>Thừa Thiên Huế</option>
+                              <option>Kiên Giang</option>
+                              <option>Bắc Ninh</option>
+                              <option>Quảng Nam</option>
+                              <option>Bà Rịa - Vũng Tàu</option>
+                              <option>Đắk Lắk</option>
+                              <option>Ngệ An</option>
+                              <option>Hải Dương</option>
+                              <option>Lâm Đồng</option>
+                              <option>Thái Bình</option>
+                              <option>Nam Định</option>
+                              <option>Phú Thọ</option>
+                              <option>Bình Thuận</option>
+                              <option>Vĩnh Phúc</option>
+                              <option>Ninh Bình</option>
+                              <option>Quảng Ngãi</option>
+                              <option>Bình Phước</option>
                            </select>
                         </div>
                      </div>
-                     <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+                  <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
                         <div class="input-group">
                            <div class="input-group-addon"><i class="mdi mdi-city"></i></div>
                            <select class="form-control select2" name="location">
-                              <option disabled="" selected="">Any Status</option>
-                              <option>Heigh </option>
-                              <option>Midium</option>
-                              <option>Normal</option>
+                              <option disabled="" selected="">Đối tượng</option>
+                              <option>Đơn vị thu mua</option>
+                              <option>Doanh nghiệp</option>
                            </select>
                         </div>
                      </div>
-                     <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+                  <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
                         <div class="input-group">
                            <div class="input-group-addon"><i class="mdi mdi-home-modern"></i></div>
                            <select class="form-control select2" name="location">
-                              <option disabled="" selected="">Any Type</option>
-                              <option>Property Types</option>
-                              <option value="">House/Villa</option>
-                              <option value="">Flat</option>
-                              <option value="">Plot/Land</option>
-                              <option value="">Office Space</option>
-                              <option value="">Shop/Showroom</option>
-                              <option value="">Commercial Land</option>
-                              <option value="">Warehouse/ Godown</option>
-                              <option value="">Industrial Building</option>
+                              <option disabled="" selected="">Danh mục phế liệu</option>
+                              <option value="">Sắt</option>
+                              <option value="">Đồng</option>
+                              <option value="">Nhôm</option>
+                              <option value="">Chì</option>
+                              <option value="">Kẽm</option>
+                              <option value="">Inox</option>
+                              <option value="">Thép</option>
+                              <option value="">Hợp kim</option>
+                              <option value="">Thùng phi</option>
+                              <option value="">Gang</option>
+                              <option value="">Điện tử</option>
+                              <option value="">Niken</option>
+                              <option value="">Nhựa</option>
+                              <option value="">Giấy</option>
+                              <option value="">Cao su</option>
+                              <option value="">Thủy tinh</option>
+                              <option value="">Khác</option>
                            </select>
                         </div>
                      </div>
-                     <div class="col-lg-3 col-md-4 col-sm-6 col-6">
-                        <div class="input-group">
-                           <div class="input-group-addon"><i class="mdi mdi-hotel"></i></div>
-                           <select class="form-control select2" name="location">
-                              <option disabled="" selected="">Min. Bedrooms</option>
-                              <option>1</option>
-                              <option>2</option>
-                              <option>3</option>
-                              <option>4</option>
-                              <option>5</option>
-                              <option>6</option>
-                              <option>7</option>
-                              <option>8</option>
-                              <option>9</option>
-                              <option>10</option>
-                           </select>
-                        </div>
-                     </div>
-                     <div class="col-lg-3 col-md-4 col-sm-6 col-6">
-                        <div class="input-group">
-                           <div class="input-group-addon"><i class="mdi mdi-magnify-minus-outline"></i></div>
-                           <select class="form-control select2" name="location">
-                              <option disabled="" selected="">Min Size</option>
-                              <option>100</option>
-                              <option>200</option>
-                              <option>300</option>
-                              <option>400</option>
-                              <option>500</option>
-                              <option>600</option>
-                              <option>700</option>
-                              <option>800</option>
-                              <option>900</option>
-                              <option>1000</option>
-                           </select>
-                        </div>
-                     </div>
-                     <div class="col-lg-3 col-md-4 col-sm-6 col-6">
-                        <div class="input-group">
-                           <div class="input-group-addon"><i class="mdi mdi-magnify-plus-outline"></i></div>
-                           <select class="form-control select2" name="location">
-                              <option disabled="" selected="">Max Size</option>
-                              <option>1000</option>
-                              <option>2000</option>
-                              <option>3000</option>
-                              <option>4000</option>
-                              <option>5000</option>
-                              <option>6000</option>
-                              <option>7000</option>
-                              <option>8000</option>
-                              <option>9000</option>
-                              <option>10000</option>
-                           </select>
-                        </div>
-                     </div>
-                     <div class="col-lg-3 col-md-4 col-sm-6 col-6">
-                        <div class="input-group">
-                           <div class="input-group-addon"><i class="mdi mdi-hot-tub"></i></div>
-                           <select class="form-control select2" name="location">
-                              <option disabled="" selected="">Baths</option>
-                              <option>1</option>
-                              <option>2</option>
-                              <option>3</option>
-                              <option>4</option>
-                              <option>5</option>
-                              <option>6</option>
-                              <option>7</option>
-                              <option>8</option>
-                              <option>9</option>
-                              <option>10</option>
-                           </select>
-                        </div>
-                     </div>
-                     <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+                  <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
                         <div class="input-group"><button type="submit" class="btn btn-success btn-block no-radius font-weight-bold">SEARCH</button>   </div>
                      </div>
+                  </div>
                   </div>
                </form>
             </div>
@@ -274,37 +216,37 @@
                <div class="col-lg-3 col-md-3">
                   <div class="card">
                      <div class="card-body">
-                        <h5 class="card-title mb-3">Property Type</h5>
+                        <h5 class="card-title mb-3">Loại phế liệu</h5>
                         <ul class="sidebar-card-list">
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> House/Villa <span class="sidebar-badge">90</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Flat <span class="sidebar-badge">60</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Plot/Land <span class="sidebar-badge">44</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Office Space <span class="sidebar-badge">38</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Shop/Showroom <span class="sidebar-badge">29</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Commercial Land <span class="sidebar-badge">28</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Warehouse/ Godown <span class="sidebar-badge">12</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Industrial Building <span class="sidebar-badge">8</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Sắt<span class="sidebar-badge">90</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Đồng <span class="sidebar-badge">60</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Nhôm <span class="sidebar-badge">44</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Inox<span class="sidebar-badge">38</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Giấy, nhựa <span class="sidebar-badge">29</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Máy móc cũ <span class="sidebar-badge">28</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Thiết bị điện tử<span class="sidebar-badge">12</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Khác<span class="sidebar-badge">8</span></a></li>
                         </ul>
                      </div>
                   </div>
                   <div class="card">
                      <div class="card-body">
-                        <h5 class="card-title mb-3">Property Status</h5>
+                        <h5 class="card-title mb-3">Đối tượng</h5>
                         <ul class="sidebar-card-list">
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> For Rent <span class="sidebar-badge">600</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> For Sale <span class="sidebar-badge">1200</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Đơn vị thu mua <span class="sidebar-badge">600</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Doanh nghiệp <span class="sidebar-badge">1200</span></a></li>
                         </ul>
                      </div>
                   </div>
                   <div class="card">
                      <div class="card-body">
-                        <h5 class="card-title mb-3">Property By City</h5>
+                        <h5 class="card-title mb-3">Thu mua theo khu vực</h5>
                         <ul class="sidebar-card-list">
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> New York <span class="sidebar-badge">220</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Los Angeles <span class="sidebar-badge">150</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Chicago <span class="sidebar-badge">100</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Houston <span class="sidebar-badge">50</span></a></li>
-                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Philadelphia <span class="sidebar-badge">23</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Hà Nội <span class="sidebar-badge">220</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> TP.HCM <span class="sidebar-badge">150</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Đà Nẵng <span class="sidebar-badge">100</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Cần Thơ <span class="sidebar-badge">50</span></a></li>
+                           <li><a href="#"><i class="mdi mdi-chevron-right"></i> Bình Định <span class="sidebar-badge">23</span></a></li>
                         </ul>
                      </div>
                   </div>
@@ -367,11 +309,9 @@
                            <i class="mdi mdi-filter"></i> Sort by 
                            </button>
                            <div class="dropdown-menu float-right" aria-labelledby="dropdownMenuButton">
-                              <a class="dropdown-item" href="#"><i class="mdi mdi-chevron-right"></i> Popularity </a>
-                              <a class="dropdown-item" href="#"><i class="mdi mdi-chevron-right"></i> New </a>
-                              <a class="dropdown-item" href="#"><i class="mdi mdi-chevron-right"></i> Discount </a>
-                              <a class="dropdown-item" href="#"><i class="mdi mdi-chevron-right"></i> Price: Low to High </a>
-                              <a class="dropdown-item" href="#"><i class="mdi mdi-chevron-right"></i> Price: High to Low </a>
+                              <a class="dropdown-item" href="#"><i class="mdi mdi-chevron-right"></i> Giá cao nhất </a>
+                              <a class="dropdown-item" href="#"><i class="mdi mdi-chevron-right"></i> Giá thấp nhất </a>
+                              <a class="dropdown-item" href="#"><i class="mdi mdi-chevron-right"></i> Khu vực gần nhất </a>
                            </div>
                         </div>
                      </div>
@@ -380,19 +320,19 @@
                      <div class="col-lg-6 col-md-6">
                         <div class="card card-list">
                            <a href="#">
-                              <span class="badge badge-success">For Sale</span>
-                              <img class="card-img-top" src="img/list/1.png" alt="Card image cap">
+                              <span class="badge badge-success">Thu mua Sắt</span>
+                              <img class="card-img-top" src="img/list/1.png" alt="Thu mua sắt">
                               <div class="card-body">
-                                 <h5 class="card-title">House in Kent Street</h5>
-                                 <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> 127 Kent Sreet, Sydny, NEW 2000</h6>
+                                 <h5 class="card-title">Thu mua phế liệu sắt giá cao</h5>
+                                 <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> TP.HCM, Bình Dương</h6>
                                  <h2 class="text-success mb-0 mt-3">
-                                    $130,000 <small>/month</small>
+                                    12.000đ <small>/kg</small>
                                  </h2>
+                                 <p class="mb-0 mt-2">Chuyên thu mua sắt công trình, nhà xưởng, giá cao tận nơi.</p>
                               </div>
                               <div class="card-footer">
-                                 <span><i class="mdi mdi-sofa"></i> Beds : <strong>3</strong></span>
-                                 <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>2</strong></span>
-                                 <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>587 sq ft</strong></span>
+                                 <span><i class="mdi mdi-phone"></i> 0901 234 567</span>
+                                 <span><i class="mdi mdi-email"></i> lienhe@phelieu.com</span>
                               </div>
                            </a>
                         </div>
@@ -400,108 +340,25 @@
                      <div class="col-lg-6 col-md-6">
                         <div class="card card-list">
                            <a href="#">
-                              <span class="badge badge-secondary">For Rent</span>
-                              <img class="card-img-top" src="img/list/2.png" alt="Card image cap">
+                              <span class="badge badge-secondary">Thu mua Đồng</span>
+                              <img class="card-img-top" src="img/list/2.png" alt="Thu mua đồng">
                               <div class="card-body">
-                                 <h5 class="card-title">Family House in Hudson</h5>
-                                 <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> Hoboken, NJ, USA</h6>
+                                 <h5 class="card-title">Thu mua phế liệu đồng giá cao</h5>
+                                 <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> Hà Nội, Hải Phòng</h6>
                                  <h2 class="text-success mb-0 mt-3">
-                                    $127,000 <small>/month</small>
+                                    90.000đ <small>/kg</small>
                                  </h2>
+                                 <p class="mb-0 mt-2">Nhận thu mua đồng cáp, đồng đỏ, đồng vàng, giá cao, thanh toán nhanh.</p>
                               </div>
                               <div class="card-footer">
-                                 <span><i class="mdi mdi-sofa"></i> Beds : <strong>5</strong></span>
-                                 <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>3</strong></span>
-                                 <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>300 sq ft</strong></span>
+                                 <span><i class="mdi mdi-phone"></i> 0902 345 678</span>
+                                 <span><i class="mdi mdi-email"></i> dong@phelieu.com</span>
                               </div>
                            </a>
                         </div>
                      </div>
                   </div>
-                  <div class="row">
-                     <div class="col-lg-6 col-md-6">
-                        <div class="card card-list">
-                           <a href="#">
-                              <span class="badge badge-danger">For Sale</span>
-                              <img class="card-img-top" src="img/list/4.png" alt="Card image cap">
-                              <div class="card-body">
-                                 <h5 class="card-title">Store Space Greenville</h5>
-                                 <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> 250-260 3rd St, Hoboken, NJ 07030, USA</h6>
-                                 <h2 class="text-success mb-0 mt-3">
-                                    $25,000 <small>/month</small>
-                                 </h2>
-                              </div>
-                              <div class="card-footer">
-                                 <span><i class="mdi mdi-sofa"></i> Beds : <strong>6</strong></span>
-                                 <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>4</strong></span>
-                                 <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>987 sq ft</strong></span>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-lg-6 col-md-6">
-                        <div class="card card-list">
-                           <a href="#">
-                              <span class="badge badge-warning">For Rent</span>
-                              <img class="card-img-top" src="img/list/5.png" alt="Card image cap">
-                              <div class="card-body">
-                                 <h5 class="card-title">Villa in Melbourne</h5>
-                                 <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> NJ 07305, USA</h6>
-                                 <h2 class="text-success mb-0 mt-3">
-                                    $12,000 <small>/month</small>
-                                 </h2>
-                              </div>
-                              <div class="card-footer">
-                                 <span><i class="mdi mdi-sofa"></i> Beds : <strong>8</strong></span>
-                                 <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>4</strong></span>
-                                 <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>120 sq ft</strong></span>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="row">
-                     <div class="col-lg-6 col-md-6">
-                        <div class="card card-list">
-                           <a href="#">
-                              <span class="badge badge-info">For Rent</span>
-                              <img class="card-img-top" src="img/list/6.png" alt="Card image cap">
-                              <div class="card-body">
-                                 <h5 class="card-title">Villa on Hollywood Boulev</h5>
-                                 <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> The Village, Jersey City, NJ 07302, USA</h6>
-                                 <h2 class="text-success mb-0 mt-3">
-                                    $356, 000 <small>/month</small>
-                                 </h2>
-                              </div>
-                              <div class="card-footer">
-                                 <span><i class="mdi mdi-sofa"></i> Beds : <strong>1</strong></span>
-                                 <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>3</strong></span>
-                                 <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>187 sq ft</strong></span>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-lg-6 col-md-6">
-                        <div class="card card-list">
-                           <a href="#">
-                              <span class="badge badge-success">For Sale</span>
-                              <img class="card-img-top" src="img/list/3.png" alt="Card image cap">
-                              <div class="card-body">
-                                 <h5 class="card-title">Loft Above The City</h5>
-                                 <h6 class="card-subtitle mb-2 text-muted"><i class="mdi mdi-home-map-marker"></i> Hope Street (Stop P), London SW11, UK</h6>
-                                 <h2 class="text-success mb-0 mt-3">
-                                    $55,000 <small>/month</small>
-                                 </h2>
-                              </div>
-                              <div class="card-footer">
-                                 <span><i class="mdi mdi-sofa"></i> Beds : <strong>2</strong></span>
-                                 <span><i class="mdi mdi-scale-bathroom"></i> Baths : <strong>1</strong></span>
-                                 <span><i class="mdi mdi-move-resize-variant"></i> Area : <strong>100 sq ft</strong></span>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                  </div>
+
                   <nav class="mt-5">
                      <ul class="pagination justify-content-center">
                         <li class="page-item disabled">

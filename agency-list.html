@@ -19,7 +19,26 @@
       <link href="vendor/select2/css/select2.min.css" rel="stylesheet" />
       <!-- Custom styles for this template -->
       <link href="css/style.css" rel="stylesheet">
+   <!-- Google Fonts: Barlow -->
+   <link href="https://fonts.googleapis.com/css?family=Barlow:400,500,600,700&display=swap" rel="stylesheet">
    </head>
+   <style>
+         body, html {
+             font-family: 'Barlow', Arial, Helvetica, sans-serif !important;
+         }
+         /* Đảm bảo logo và các hình logo công ty đều cùng tỉ lệ 285x201 */
+         .logo-img-fixed, .card-img-top.logo-img-fixed, .footer-logo.logo-img-fixed {
+            width: 285px !important;
+            height: 201px !important;
+            object-fit: cover !important;
+            object-position: center;
+            background: #fff;
+            border-radius: 8px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+         }
+   </style>
    <body>
       <!-- Navbar -->
       <header>
@@ -38,35 +57,18 @@
                         Home
                         </a>
                      </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        Properties
+                     <li class="nav-item">
+                        <a class="nav-link" href="properties-grid.html">
+                        Bài đăng
                         </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="properties-grid.html">Properties Grid</a>
-                           <a class="dropdown-item" href="properties-list.html">Properties List</a>
-                           <a class="dropdown-item" href="property-single-slider.html">Property Single Slider</a>
-                           <a class="dropdown-item" href="property-single-gallery.html">Property Single Gallery</a>
-                        </div>
                      </li>
                      <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        Agency
+                        Hồ sơ
                         </a>
                         <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="agency-list.html">Agency List</a>
-                           <a class="dropdown-item" href="agency-profile.html">Agency Profile</a>
-                           <a class="dropdown-item" href="agents.html">Agents</a>
-                           <a class="dropdown-item" href="agent-profile.html">Agent Profile</a>
-                        </div>
-                     </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        Blog
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="blog.html">Blog</a>
-                           <a class="dropdown-item" href="blog-single.html">Blog Single</a>
+                           <a class="dropdown-item" href="agency-list.html">Danh sách đơn vị thu mua</a>
+                           <a class="dropdown-item" href="agency-profile.html">Hồ sơ đơn vị thu mua</a>
                         </div>
                      </li>
                      <li class="nav-item dropdown">
@@ -113,9 +115,9 @@
          <div class="container">
             <div class="row">
                <div class="col-md-12 text-center">
-                  <h1 class="mt-0 mb-3 text-white">Agency List</h1>
+                  <h1 class="mt-0 mb-3 text-white">Danh sách đơn vị thu mua</h1>
                   <div class="breadcrumbs">
-                     <p class="mb-0 text-white"><a class="text-white" href="#">Home</a>  /  <span class="text-success">Agency List</span></p>
+                     <p class="mb-0 text-white"><a class="text-white" href="#">Home</a>  /  <span class="text-success">Danh sách đơn vị thu mua</span></p>
                   </div>
                </div>
             </div>
@@ -130,17 +132,17 @@
                   <div class="row">
                      <div class="col-lg-12 col-md-12">
                         <div class="card card-list card-list-view">
-                           <a href="#">
+                           <a href="agency-profile.html?id=vietduc">
                               <div class="row no-gutters">
                                  <div class="col-lg-4 col-md-4">               
                                     <span class="badge badge-success">10 Property</span>
-                                    <img class="card-img-top" src="img/agency-list/1.png" alt="Card image cap">
+                                    <img class="card-img-top" src="img/company/VietDuc.jpg" alt="Card image cap">
                                  </div>
                                  <div class="col-lg-8 col-md-8">
                                     <div class="card-body">
-                                       <h3>House in Kent Street</h3>
-                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i> 127 Kent Sreet, Sydny, NEW 2000</h6>
-                                       <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum.  consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum. </p>
+                                       <h3>Phế Liệu Việt Đức</h3>
+                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i> TP.HCM, Hà Nội, Bình Dương,...</h6>
+                                       <p class="mb-0">Công ty thu mua phế liệu giá cao TPHCM và toàn quốc Việt Đức mua hàng tận nơi: chuyên mua phế liệu sắt, phế liệu gang, phế liệu hợp kim, thu mua mũi khoan, dao phay ngon, thép gió, phế liệu Niken, phế liệu thiếc, xi mạ bạc, xi mạ vàng, thuỷ tinh, giấy vụn, xác nhà cũ, đồ gia dụng, linh kiện điện tử, vải tồn thanh lý, mua thiết bị máy móc, công ty thanh lý.</p>
                                     </div>
                                     <div class="card-footer">
                                        <span><i class="mdi mdi-phone"></i> (+91) 123 456 7890</span>
@@ -154,17 +156,17 @@
                      </div>
                      <div class="col-lg-12 col-md-12">
                         <div class="card card-list card-list-view">
-                           <a href="#">
+                           <a href="agency-profile.html?id=phelieuvn">
                               <div class="row no-gutters">
                                  <div class="col-lg-4 col-md-4">               
                                     <span class="badge badge-danger">16 Property</span>
-                                    <img class="card-img-top" src="img/agency-list/2.png" alt="Card image cap">
+                                    <img class="card-img-top" src="img/company/phelieuvn.png" alt="Card image cap">
                                  </div>
                                  <div class="col-lg-8 col-md-8">
                                     <div class="card-body">
-                                       <h3>Rodeo Realty</h3>
-                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i>  Hoboken, NJ, USA</h6>
-                                       <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum.  consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum. </p>
+                                       <h3>Phế Liệu VN</h3>
+                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i>  TP.HCM, Bình Dương, Đồng Nai, Long An, Vũng Tàu, Tây Ninh, Bình Phước, Tiền Giang, Bình Thuận, Đà Nẵng, Hà Nội</h6>
+                                       <p class="mb-0">Thu mua đa dạng các loại phế liệu kim loại, phế liệu phi kim, thiết bị, linh kiện, máy móc thanh lý từ công trình, nhà kho, xưởng sản xuất. Bao gồm: phế liệu đồng, phế liệu sắt, phế liệu nhôm, phế liệu inox, phế liệu kẽm, phế liệu thiếc, phế liệu niken, phế liệu gang, thép gió, phế liệu hợp kim, bạc phế liệu, thiết bị điện tử thanh lý, dây chuyền sản xuất – máy móc cũ thanh lý.  </p>
                                     </div>
                                     <div class="card-footer">
                                        <span><i class="mdi mdi-phone"></i> (+91) 123 456 7890</span>
@@ -178,17 +180,17 @@
                      </div>
                      <div class="col-lg-12 col-md-12">
                         <div class="card card-list card-list-view">
-                           <a href="#">
+                           <a href="agency-profile.html?id=vietphat">
                               <div class="row no-gutters">
                                  <div class="col-lg-4 col-md-4">               
                                     <span class="badge badge-info">60 Property</span>
-                                    <img class="card-img-top" src="img/agency-list/3.png" alt="Card image cap">
+                                    <img class="card-img-top" src="img/company/Logo-phe-lieu-viet-phat-1024x724.png" alt="Card image cap">
                                  </div>
                                  <div class="col-lg-8 col-md-8">
                                     <div class="card-body">
-                                       <h3>Platinum Properties</h3>
-                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i>   Hope Street (Stop P), London SW11, UK</h6>
-                                       <p class="mb-0">Ipsum dolor sit amet, consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum.  consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum. </p>
+                                       <h3>Phế Liệu Việt Phát</h3>
+                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i> Cần Thơ, Long An</h6>
+                                       <p class="mb-0">Phế Liệu Việt Phát là đơn vị uy tín chuyên thu mua phế liệu trên toàn quốc, đặc biệt tại khu vực miền Tây như Cần Thơ, Long An,… Với nhiều năm kinh nghiệm trong ngành, chúng tôi cam kết mang đến dịch vụ thu mua tận nơi, nhanh chóng, giá cao và không ép giá. Đội ngũ nhân viên chuyên nghiệp, nhiệt tình, sẵn sàng phục vụ 24/7 và linh hoạt theo lịch hẹn của khách hàng. </p>
                                     </div>
                                     <div class="card-footer">
                                        <span><i class="mdi mdi-phone"></i> (+91) 123 456 7890</span>
@@ -202,17 +204,17 @@
                      </div>
                      <div class="col-lg-12 col-md-12">
                         <div class="card card-list card-list-view">
-                           <a href="#">
+                           <a href="agency-profile.html?id=quangdat">
                               <div class="row no-gutters">
                                  <div class="col-lg-4 col-md-4">               
                                     <span class="badge badge-primary">05 Property</span>
-                                    <img class="card-img-top" src="img/agency-list/4.png" alt="Card image cap">
+                                    <img class="card-img-top" src="img/company/logo-phe-lieu-quang-dat.jpg" alt="Card image cap">
                                  </div>
                                  <div class="col-lg-8 col-md-8">
                                     <div class="card-body">
-                                       <h3>House in Kent Street</h3>
-                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i> 127 Kent Sreet, Sydny, NEW 2000</h6>
-                                       <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum.  consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum. </p>
+                                       <h3>Phế Liệu Quang Đạt</h3>
+                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i> TP.HCM</h6>
+                                       <p class="mb-0">Với nhiều năm kinh nghiệm trong ngành phế liệu tại TP.HCM nói riêng và trên toàn quốc nói chung cam kết đem đến cho quý khách hàng dịch vụ thu mua phế liệu giá cao, tận nơi, chuyên nghiệp và uy tín với mức giá tốt nhất.</p>
                                     </div>
                                     <div class="card-footer">
                                        <span><i class="mdi mdi-phone"></i> (+91) 123 456 7890</span>
@@ -226,17 +228,17 @@
                      </div>
                      <div class="col-lg-12 col-md-12">
                         <div class="card card-list card-list-view">
-                           <a href="#">
+                           <a href="agency-profile.html?id=tuanphat">
                               <div class="row no-gutters">
                                  <div class="col-lg-4 col-md-4">               
                                     <span class="badge badge-dark">99 Property</span>
-                                    <img class="card-img-top" src="img/agency-list/5.png" alt="Card image cap">
+                                    <img class="card-img-top" src="img/company/TuanPhat.jpg" alt="Card image cap">
                                  </div>
                                  <div class="col-lg-8 col-md-8">
                                     <div class="card-body">
-                                       <h3>Rodeo Realty</h3>
-                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i>  Hoboken, NJ, USA</h6>
-                                       <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum.  consectetur adipiscing elit. Quisqu lobortis tincidunt est, et euismod purus suscipit quis. Etiam euismod ornare elementum. </p>
+                                       <h3>Phế Liệu Tuấn Phát</h3>
+                                       <h6 class="card-subtitle mt-1 mb-4 text-muted"><i class="mdi mdi-home-map-marker"></i>TP.HCM</h6>
+                                       <p class="mb-0">Thông thường Tuấn Phát Mua Nhiều các phế liệu như: Sắt thép, Nhôm, Đồng, Inox, Gang, Nhựa, Chì Kẽm, phế liệu điện tử…Những loại phế liệu này là phế liệu phổ thông và có rất nhiều giá trị cũng khá cao. </p>
                                     </div>
                                     <div class="card-footer">
                                        <span><i class="mdi mdi-phone"></i> (+91) 123 456 7890</span>

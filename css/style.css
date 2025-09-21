@@ -24,17 +24,18 @@ Version: 1.0
 	-- Mobile Media
 */
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&amp;display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@100;200;300;400;500;600;700;800;900&amp;display=swap');
 /* Body */
 body {
     background-color: #f0f2f5;
     font-size: 13px;
-	font-family: 'Poppins', sans-serif;
+	font-family: 'Barlow', sans-serif;
     line-height: 25px;
 	color: #34495e;
 }
 h1, h2, h3, h4, h5, h6 {
 	color: #000000;
+    font-family: 'Barlow', sans-serif;
 }
 p {
     font-size: 13px;
