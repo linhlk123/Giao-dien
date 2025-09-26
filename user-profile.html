@@ -5,11 +5,6 @@
 <head>
       <!-- Google Fonts: Barlow -->
       <link href="https://fonts.googleapis.com/css?family=Barlow:400,500,600,700&display=swap" rel="stylesheet">
-      <style>
-         body, html {
-            font-family: 'Barlow', Arial, Helvetica, sans-serif !important;
-         }
-      </style>
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
       <meta name="description" content="Webartinfo">
@@ -44,13 +39,28 @@
                   <ul class="navbar-nav ml-auto mt-2 mt-lg-0">
                      <li class="nav-item">
                         <a class="nav-link" href="index.html">
-                        Home
+                        Trang chủ
                         </a>
                      </li>
-                     <li class="nav-item">
-                        <a class="nav-link" href="properties-grid.html">
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
+                           aria-haspopup="true" aria-expanded="false">
                         Bài đăng
                         </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
+                           <a class="dropdown-item" href="agency-list.html">Cơ sở phế liệu</a>
+                           <a class="dropdown-item" href="agency-profile.html">Doanh nghiệp</a>
+                        </div>
+                     </li>
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
+                           aria-haspopup="true" aria-expanded="false">
+                        Người bán
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
+                           <a class="dropdown-item" href="agency-list.html">Cơ sở phế liệu</a>
+                           <a class="dropdown-item" href="business-list.html">Doanh nghiệp xanh</a>
+                        </div>
                      </li>
                      <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
@@ -58,35 +68,10 @@
                         Hồ sơ
                         </a>
                         <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="agency-list.html">Danh sách đơn vị thu mua</a>
-                           <a class="dropdown-item" href="agency-profile.html">Hồ sơ đơn vị thu mua</a>
-                           <a class="dropdown-item" href="agents.html">Danh sách doanh nghiệp</a>
-                           <a class="dropdown-item" href="agent-profile.html">Hồ sơ doanh nghiệp</a>
-                        </div>
-                     </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
-                           aria-haspopup="true" aria-expanded="false">
-                        My Account
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="user-profile.html">User Profile</a>
-                           <a class="dropdown-item" href="social-profiles.html">Social Profiles</a>
-                           <a class="dropdown-item" href="my-properties.html">My Properties</a>
-                           <a class="dropdown-item" href="favorite-properties.html">Favorite Properties</a>
-                           <a class="dropdown-item" href="add-property.html">Add Property</a>
-                        </div>
-                     </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
-                           aria-haspopup="true" aria-expanded="false">
-                        Pages
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="about.html">About Us</a>
-                           <a class="dropdown-item" href="faq.html">FAQ</a>
-                           <a class="dropdown-item" href="contact.html">Contact</a>
-                           <a class="dropdown-item" href="not-found.html">404 Page</a>
+                           <a class="dropdown-item" href="user-profile.html">Hồ sơ cá nhân</a>
+                           <a class="dropdown-item" href="social-profiles.html">Mạng xã hội</a>
+                           <a class="dropdown-item" href="my-properties.html">Bài đăng của tôi</a>
+                           <a class="dropdown-item" href="add-property.html">Thêm bài đăng</a>
                         </div>
                      </li>
                   </ul>
@@ -111,18 +96,18 @@
             <div class="row align-items-center mt-2 mb-5 pb-4">
                <div class="col">
                   <!-- Heading -->
-                  <h1 class="text-white mb-2">
-                     User Profile
+                  <h1 class="text-white mb-2" style="font-family: 'Barlow', sans-serif;">
+                     Thông tin cá nhân
                   </h1>
                   <!-- Text -->
                   <h6 class="font-weight-normal text-white-50 mb-0">
-                     Settings for <a class="text-reset" href="mailto:yoursite@gmail.com">yoursite@gmail.com</a>
+                     Quản lý thông tin cá nhân, doanh nghiệp hoặc cơ sở phế liệu của bạn
                   </h6>
                </div>
                <div class="col-auto">
                   <!-- Button -->
                   <button class="btn btn-sm btn-primary">
-                  Log Out
+                  Đăng xuất
                   </button>
                </div>
             </div>
@@ -141,70 +126,66 @@
                      <div class="card-body">
                         <!-- Heading -->
                         <h6 class="text-uppercase mt-0 mb-3">
-                           Account
+                           Tài khoản
                         </h6>
                         <ul class="nav">
                            <li class="nav-item">
-                              <a class="nav-link active text-success" href="user-profile.html">User Profile</a>
+                              <a class="nav-link active text-success" href="user-profile.html">Thông tin cá nhân</a>
                            </li>
                            <li class="nav-item">
-                              <a class="nav-link" href="social-profiles.html">Social Profiles</a>
+                              <a class="nav-link" href="social-profiles.html">Mạng xã hội</a>
                            </li>
                            <li class="nav-item">
-                              <a class="nav-link" href="my-properties.html">My Properties</a>
+                              <a class="nav-link" href="my-properties.html">Bài đăng của tôi</a>
                            </li>
                            <li class="nav-item">
-                              <a class="nav-link" href="add-property.html">Add Property</a>
+                              <a class="nav-link" href="add-property.html">Thêm bài đăng</a>
                            </li>
                         </ul>
                      </div>
                   </div>
                </div>
                <div class="col-lg-9 col-md-9">
-                  <form>
-                     <div class="card padding-card">
-                        <div class="card-body">
-                           <h5 class="card-title mb-4">Personal Details</h5>
-                           <div class="form-group">
-                              <label>First Name <span class="text-danger">*</span></label>
-                              <input type="text" class="form-control" placeholder="Enter First Name">
-                           </div>
-                           <div class="form-group">
-                              <label>Last Name <span class="text-danger">*</span></label>
-                              <input type="text" class="form-control" placeholder="Enter Last Name">
-                           </div>
-                           <div class="form-group">
-                              <label>Email Address <span class="text-danger">*</span></label>
-                              <input type="email" class="form-control" placeholder="Enter Email Address">
-                           </div>
-                           <div class="form-group">
-                              <label>Phone <span class="text-danger">*</span></label>
-                              <input type="text" class="form-control" placeholder="Enter Phone">
-                           </div>
-                           <div class="form-group">
-                              <label>Location <span class="text-danger">*</span></label>
-                              <input type="text" class="form-control" placeholder="Enter Locations">
-                           </div>
-                           <div class="form-group">
-                              <label>About Me <span class="text-danger">*</span></label>
-                              <textarea rows="10" cols="100" class="form-control"></textarea>
-                           </div>
+                  <form class="card padding-card" style="max-width:600px;margin:auto;">
+                     <div class="card-body">
+                        <h4 class="mb-4">Đăng ký doanh nghiệp / cơ sở phế liệu</h4>
+                        <div class="form-group">
+                           <label for="businessType">Loại hình đăng ký</label>
+                           <select class="form-control" id="businessType" name="businessType">
+                              <option value="doanhnghiep">Doanh nghiệp</option>
+                              <option value="cosophelieu">Cơ sở phế liệu</option>
+                           </select>
                         </div>
-                     </div>
-                     <div class="card padding-card">
-                        <div class="card-body">
-                           <h5 class="card-title mb-4">Change Password</h5>
-                           <div class="form-group">
-                              <label>Password <span class="text-danger">*</span></label>
-                              <input type="password" class="form-control" placeholder="">
-                           </div>
-                           <div class="form-group">
-                              <label>Confirm Password <span class="text-danger">*</span></label>
-                              <input type="password" class="form-control" placeholder="">
-                           </div>
+                        <div class="form-group">
+                           <label for="companyName">Tên doanh nghiệp / cơ sở</label>
+                           <input type="text" class="form-control" id="companyName" name="companyName" placeholder="Nhập tên doanh nghiệp hoặc cơ sở phế liệu">
                         </div>
+                        <div class="form-group">
+                           <label for="ownerName">Tên người đại diện</label>
+                           <input type="text" class="form-control" id="ownerName" name="ownerName" placeholder="Nhập tên người đại diện">
+                        </div>
+                        <div class="form-group">
+                           <label for="phone">Số điện thoại</label>
+                           <input type="text" class="form-control" id="phone" name="phone" placeholder="Nhập số điện thoại">
+                        </div>
+                        <div class="form-group">
+                           <label for="email">Email</label>
+                           <input type="email" class="form-control" id="email" name="email" placeholder="Nhập email">
+                        </div>
+                        <div class="form-group">
+                           <label for="address">Địa chỉ</label>
+                           <input type="text" class="form-control" id="address" name="address" placeholder="Nhập địa chỉ">
+                        </div>
+                        <div class="form-group">
+                           <label for="businessField">Lĩnh vực hoạt động</label>
+                           <input type="text" class="form-control" id="businessField" name="businessField" placeholder="Nhập lĩnh vực hoạt động (VD: thu gom, tái chế, vận chuyển...)">
+                        </div>
+                        <div class="form-group">
+                           <label for="description">Giới thiệu doanh nghiệp / cơ sở</label>
+                           <textarea class="form-control" id="description" name="description" rows="3" placeholder="Mô tả ngắn về doanh nghiệp hoặc cơ sở phế liệu"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-success btn-block">Đăng ký</button>
                      </div>
-                     <button type="submit" class="btn btn-success">SAVE EDITS</button>
                   </form>
                </div>
             </div>

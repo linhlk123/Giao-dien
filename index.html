@@ -1,30 +1,3 @@
-   <style>
-      .carousel-inner .overlay {
-         background: rgba(245, 238, 238, 0.8); /* giảm opacity xuống 0.25 thay vì 0.5 */
-      }
-   </style>
-      <style>
-         .card.card-list {
-            width: 340px;
-            margin-left: auto;
-            margin-right: auto;
-            margin-top: 10px;   
-         }
-         @media (max-width: 350px) {
-            .card.card-list, .scrap-img-wrap {
-               width: 100% !important;
-               min-width: 0;
-               top: -10px;
-            }
-         }
-      </style>
-                  <div class="overlay"></div>
-                  <div class="overlay"></div>
-                  <div class="overlay"></div>   
-                  <div class="overlay"></div>
-                  <div class="overlay"></div>
-                  <div class="overlay"></div>   
-<!DOCTYPE html>
 <html lang="en">
    
 
@@ -48,11 +21,6 @@
       <link href="vendor/select2/css/select2.min.css" rel="stylesheet" />
       <!-- Custom styles for this template -->
       <link href="css/style.css" rel="stylesheet">
-      <style>
-         body, html, input, button, select, textarea {
-            font-family: 'Barlow', Arial, Helvetica, sans-serif !important;
-         }
-      </style>
    </head>
    <body>
       <!-- Navbar -->
@@ -71,13 +39,28 @@
                   <ul class="navbar-nav ml-auto mt-2 mt-lg-0">
                      <li class="nav-item">
                         <a class="nav-link" href="index.html">
-                        Home
+                        Trang chủ
                         </a>
                      </li>
-                     <li class="nav-item">
-                        <a class="nav-link" href="properties-grid.html">
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
+                           aria-haspopup="true" aria-expanded="false">
                         Bài đăng
                         </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
+                           <a class="dropdown-item" href="properties-grid.html">Cơ sở phế liệu</a>
+                           <a class="dropdown-item" href="properties-grid.html">Doanh nghiệp</a>
+                        </div>
+                     </li>
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
+                           aria-haspopup="true" aria-expanded="false">
+                        Người bán
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
+                           <a class="dropdown-item" href="agency-list.html">Cơ sở phế liệu</a>
+                           <a class="dropdown-item" href="business-list.html">Doanh nghiệp xanh</a>
+                        </div>
                      </li>
                      <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
@@ -85,35 +68,10 @@
                         Hồ sơ
                         </a>
                         <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="agency-list.html">Danh sách đơn vị thu mua</a>
-                           <a class="dropdown-item" href="agency-profile.html">Hồ sơ đơn vị thu mua</a>
-                           <a class="dropdown-item" href="agents.html">Danh sách doanh nghiệp</a>
-                           <a class="dropdown-item" href="agent-profile.html">Hồ sơ doanh nghiệp</a>
-                        </div>
-                     </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
-                           aria-haspopup="true" aria-expanded="false">
-                        My Account
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="user-profile.html">User Profile</a>
-                           <a class="dropdown-item" href="social-profiles.html">Social Profiles</a>
-                           <a class="dropdown-item" href="my-properties.html">My Properties</a>
-                           <a class="dropdown-item" href="favorite-properties.html">Favorite Properties</a>
-                           <a class="dropdown-item" href="add-property.html">Add Property</a>
-                        </div>
-                     </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
-                           aria-haspopup="true" aria-expanded="false">
-                        Pages
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="about.html">About Us</a>
-                           <a class="dropdown-item" href="faq.html">FAQ</a>
-                           <a class="dropdown-item" href="contact.html">Contact</a>
-                           <a class="dropdown-item" href="not-found.html">404 Page</a>
+                           <a class="dropdown-item" href="user-profile.html">Hồ sơ cá nhân</a>
+                           <a class="dropdown-item" href="social-profiles.html">Mạng xã hội</a>
+                           <a class="dropdown-item" href="my-properties.html">Bài đăng của tôi</a>
+                           <a class="dropdown-item" href="add-property.html">Thêm bài đăng</a>
                         </div>
                      </li>
                   </ul>
@@ -277,100 +235,6 @@
             </div>
          </div>
       </section>
-   <style>
-      .custom-dropdown {
-         position: relative;
-         width: 100%;
-         display: flex;
-      }
-      .dropdown-selected {
-         background: #fff;
-         border: 1px solid #ddd;
-         padding: 8px 16px;
-         cursor: pointer;
-         border-radius: 4px;
-         width: 100%;
-         text-align: left;
-         outline: none;
-      }
-      .dropdown-list {
-         display: none;
-         position: absolute;
-         left: 0;
-         top: 100%;
-         background: #fff;
-         border: 1px solid #ddd;
-         padding: 0;
-         margin: 0;
-         list-style: none;
-         min-width: 100%;
-         z-index: 1000;
-         border-radius: 4px;
-         box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-      }
-      .dropdown-list li {
-         padding: 8px 16px;
-         cursor: pointer;
-         position: relative;
-         background: #fff;
-         white-space: nowrap;
-      }
-      .dropdown-list li:hover {
-         background: #f2f2f2;
-      }
-      .has-submenu > .dropdown-submenu {
-         display: none;
-         position: absolute;
-         left: 100%;
-         top: 0;
-         background: #fff;
-         border: 1px solid #ddd;
-         min-width: 180px;
-         border-radius: 4px;
-         z-index: 1001;
-         box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-      }
-      .has-submenu:hover > .dropdown-submenu {
-         display: block;
-      }
-      .dropdown-submenu li {
-         padding: 8px 16px;
-         white-space: nowrap;
-      }
-      .dropdown-list li.has-submenu:after {
-         content: '\25B6';
-         position: absolute;
-         right: 10px;
-      }
-      .custom-dropdown.open .dropdown-list {
-         display: block;
-      }
-   </style>
-   <script>
-      // Custom dropdown logic for DANH MỤC PHẾ LIỆU
-      const wasteDropdown = document.getElementById('waste-dropdown');
-      const wasteSelected = document.getElementById('waste-selected');
-      const wasteList = document.getElementById('waste-list');
-      const wasteInput = document.getElementById('waste-category');
-      
-      wasteSelected.addEventListener('click', function(e) {
-         wasteDropdown.classList.toggle('open');
-      });
-      document.addEventListener('click', function(e) {
-         if (!wasteDropdown.contains(e.target)) {
-            wasteDropdown.classList.remove('open');
-         }
-      });
-      // Chọn mục chính hoặc mục con
-      wasteList.addEventListener('click', function(e) {
-         if (e.target.tagName === 'LI' && !e.target.classList.contains('has-submenu')) {
-            wasteSelected.textContent = e.target.textContent;
-            wasteInput.value = e.target.textContent;
-            wasteDropdown.classList.remove('open');
-            e.stopPropagation();
-         }
-      });
-   </script>
       <!-- End Main Slider With Form -->
       <!-- Properties by City -->
       <section class="section-padding bg-white">
@@ -532,38 +396,6 @@
                               <span class="scrap-change text-danger"><i class="mdi mdi-arrow-down-bold"></i> -1.5%</span>
                            </div>
                         </div>
-      <style>
-         .scrap-img-wrap {
-            width: 311px;
-            height: 150px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 16px auto;
-            overflow: hidden;
-            border-radius: 10px;
-            background: #f8f9fa;
-         }
-         .scrap-img-wrap img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-         }
-         .scrap-price {
-            font-size: 1.3rem;
-         }
-         .scrap-change {
-            font-size: 1.1rem;
-            font-weight: 500;
-         }
-         .scrap-change.text-success {
-            color: #28a745 !important;
-         }
-         .scrap-change.text-danger {
-            color: #dc3545 !important;
-         }
-      </style>
                      </a>
                   </div>
                </div>
@@ -571,48 +403,6 @@
          </div>
       </section>
       <!-- End Properties List -->
-      <!-- Trusted Agents -->
-      <section class="section-padding bg-white">
-         <div class="section-title text-center mb-5">
-            <h2>Đội ngũ của chúng tôi</h2>
-            <p>Chúng tôi hợp tác lâu dài với các nhà máy luyện kim, công ty tái chế và đại lý thu mua phế liệu trên toàn quốc</p>
-         </div>
-         <div class="container">
-            <div class="row">
-               <div class="col-lg-4 col-md-4">
-                  <div class="agents-card text-center">
-                     <img class="img-fluid mb-4" src="img/founder/klinh.jpg" alt="">
-                     <p class="mb-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
-                        has been.
-                     </p>
-                     <h6 class="mb-0 text-success">- Stave Martin</h6>
-                     <small>Buying Agent</small>
-                  </div>
-               </div>
-               <div class="col-lg-4 col-md-4">
-                  <div class="agents-card text-center">
-                     <img class="img-fluid mb-4" src="img/user/2.jpg" alt="">
-                     <p class="mb-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
-                        has been.
-                     </p>
-                     <h6 class="mb-0 text-success">- Mark Smith</h6>
-                     <small>Selling Agent</small>
-                  </div>
-               </div>
-               <div class="col-lg-4 col-md-4">
-                  <div class="agents-card text-center">
-                     <img class="img-fluid mb-4" src="img/user/3.jpg" alt="">
-                     <p class="mb-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
-                        has been.
-                     </p>
-                     <h6 class="mb-0 text-success">- Ryan Printz</h6>
-                     <small>Real Estate Broker</small>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- End Trusted Agents -->
       <!-- Plans -->
       <section class="section-padding">
          <div class="section-title text-center mb-5">
@@ -643,114 +433,9 @@
                </div>
             </div>
          </div>
-      <style>
-         .scrap-materials-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 24px;
-            margin-bottom: 32px;
-         }
-         .scrap-btn {
-            width: 100%;
-            padding: 24px 0;
-            background: #fff;
-            border: 1.5px solid #c7d3f7;
-            border-radius: 12px;
-            font-size: 1.15rem;
-            font-weight: 500;
-            color: #222;
-            transition: box-shadow 0.2s, border-color 0.2s, background 0.2s;
-            box-shadow: 0 1px 4px rgba(60,80,180,0.04);
-            cursor: pointer;
-            text-align: center;
-         }
-         .scrap-btn:hover, .scrap-btn:focus {
-            border-color: #1976d2;
-            background: #f4f8ff;
-            box-shadow: 0 2px 8px rgba(25,118,210,0.10);
-            color: #1976d2;
-         }
-         @media (max-width: 600px) {
-            .scrap-materials-grid {
-               grid-template-columns: 1fr;
-            }
-            .scrap-btn {
-               font-size: 1rem;
-               padding: 18px 0;
-            }
-         }
-      </style>
       </section>
       <!-- End Plans -->
-      <!-- Blog -->
-      <section class="section-padding bg-white">
-         <div class="section-title text-center mb-5">
-            <h2>Blogs We Wrote For You</h2>
-            <p>Lorem ipsum dolor sit amet.</p>
-         </div>
-         <div class="container">
-            <div class="row">
-               <div class="col-lg-4 col-md-4">
-                  <div class="card blog-card">
-                     <a href="#">
-                        <img class="card-img-top" src="img/blog/1.png" alt="Card image cap">
-                        <div class="card-body">
-                           <span class="badge badge-success">House/Villa</span>
-                           <h6>Possimus aut mollitia eum ipsum</h6>
-                           <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus aut mollitia
-                              eum ipsum fugiat odio officiis odit.
-                           </p>
-                        </div>
-                        <div class="card-footer">
-                           <p class="mb-0"><img class="rounded-circle" src="img/user/3.jpg" alt="Card image cap">
-                              <strong>Rahul Yadav</strong> On October 03, 2020
-                           </p>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <div class="col-lg-4 col-md-4">
-                  <div class="card blog-card">
-                     <a href="#">
-                        <img class="card-img-top" src="img/blog/2.png" alt="Card image cap">
-                        <div class="card-body">
-                           <span class="badge badge-danger">Shop/Showroom</span>
-                           <h6>Consectetur adipisicing elit</h6>
-                           <p class="mb-0">Cnsectetur ipsum dolor sit amet, consectetur adipisicing elit. Possimus aut
-                              mollitia eum ipsum fugiat odio officiis odit.
-                           </p>
-                        </div>
-                        <div class="card-footer">
-                           <p class="mb-0"><img class="rounded-circle" src="img/user/2.jpg" alt="Card image cap">
-                              <strong>Rahul Yadav</strong> On October 05, 2020
-                           </p>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <div class="col-lg-4 col-md-4">
-                  <div class="card blog-card">
-                     <a href="#">
-                        <img class="card-img-top" src="img/blog/3.png" alt="Card image cap">
-                        <div class="card-body">
-                           <span class="badge badge-info">Industrial Building</span>
-                           <h6>Fugiat odio officiis odit</h6>
-                           <p class="mb-0">Mollitia ipsum dolor sit amet, consectetur adipisicing elit. Possimus aut
-                              mollitia eum ipsum fugiat odio officiis odit.
-                           </p>
-                        </div>
-                        <div class="card-footer">
-                           <p class="mb-0"><img class="rounded-circle" src="img/user/1.jpg" alt="Card image cap">
-                              <strong>Rahul Yadav</strong> On October 06, 2020
-                           </p>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- End Blog -->
+
       <!-- Join Team -->
       <section class="py-5 bg-primary">
          <div class="container">
@@ -914,6 +599,31 @@
             </div>
          </div>
       </section>
+      <script>
+      // Custom dropdown logic for DANH MỤC PHẾ LIỆU
+      const wasteDropdown = document.getElementById('waste-dropdown');
+      const wasteSelected = document.getElementById('waste-selected');
+      const wasteList = document.getElementById('waste-list');
+      const wasteInput = document.getElementById('waste-category');
+      
+      wasteSelected.addEventListener('click', function(e) {
+         wasteDropdown.classList.toggle('open');
+      });
+      document.addEventListener('click', function(e) {
+         if (!wasteDropdown.contains(e.target)) {
+            wasteDropdown.classList.remove('open');
+         }
+      });
+      // Chọn mục chính hoặc mục con
+      wasteList.addEventListener('click', function(e) {
+         if (e.target.tagName === 'LI' && !e.target.classList.contains('has-submenu')) {
+            wasteSelected.textContent = e.target.textContent;
+            wasteInput.value = e.target.textContent;
+            wasteDropdown.classList.remove('open');
+            e.stopPropagation();
+         }
+      });
+   </script>
       <!-- End Copyright -->
       <!-- Bootstrap core JavaScript -->
       <script src="vendor/jquery/jquery.min.js"></script>

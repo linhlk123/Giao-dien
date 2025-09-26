@@ -38,7 +38,16 @@
             margin-left: auto;
             margin-right: auto;
          }
-   </style>
+         body, html {
+            font-family: 'Barlow', Arial, Helvetica, sans-serif !important;
+            font-weight: 500 !important;
+         }
+         h1, h2, h3, h4, h5, h6 {
+            font-family: 'Barlow', Arial, Helvetica, sans-serif !important;
+            font-weight: 700 !important;
+         }  
+      </style>
+   </head>
    <body>
       <!-- Navbar -->
       <header>
@@ -47,51 +56,48 @@
                <a class="navbar-brand text-success logo" href="index.html">
                <img class="img-fluid" src="img/logo.svg" alt="">
                </a>
-               <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+               <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse"
+                  data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
+                  aria-label="Toggle navigation">
                <span class="navbar-toggler-icon"></span>
                </button>
                <div class="collapse navbar-collapse" id="navbarResponsive">
                   <ul class="navbar-nav ml-auto mt-2 mt-lg-0">
                      <li class="nav-item">
                         <a class="nav-link" href="index.html">
-                        Home
-                        </a>
-                     </li>
-                     <li class="nav-item">
-                        <a class="nav-link" href="properties-grid.html">
-                        Bài đăng
+                        Trang chủ
                         </a>
                      </li>
                      <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
+                           aria-haspopup="true" aria-expanded="false">
+                        Bài đăng
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
+                           <a class="dropdown-item" href="properties-grid.html">Cơ sở phế liệu</a>
+                           <a class="dropdown-item" href="properties-grid.html">Doanh nghiệp</a>
+                        </div>
+                     </li>
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
+                           aria-haspopup="true" aria-expanded="false">
+                        Người bán
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
+                           <a class="dropdown-item" href="agency-list.html">Cơ sở phế liệu</a>
+                           <a class="dropdown-item" href="business-list.html">Doanh nghiệp xanh</a>
+                        </div>
+                     </li>
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown"
+                           aria-haspopup="true" aria-expanded="false">
                         Hồ sơ
                         </a>
                         <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="agency-list.html">Danh sách đơn vị thu mua</a>
-                           <a class="dropdown-item" href="agency-profile.html">Hồ sơ đơn vị thu mua</a>
-                        </div>
-                     </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        My Account
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="user-profile.html">User Profile</a>
-                           <a class="dropdown-item" href="social-profiles.html">Social Profiles</a>
-                           <a class="dropdown-item" href="my-properties.html">My Properties</a>
-                           <a class="dropdown-item" href="favorite-properties.html">Favorite Properties</a>
-                           <a class="dropdown-item" href="add-property.html">Add Property</a>
-                        </div>
-                     </li>
-                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownPortfolio" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        Pages
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdownPortfolio">
-                           <a class="dropdown-item" href="about.html">About Us</a>
-                           <a class="dropdown-item" href="faq.html">FAQ</a>
-                           <a class="dropdown-item" href="contact.html">Contact</a>
-                           <a class="dropdown-item" href="not-found.html">404 Page</a>
+                           <a class="dropdown-item" href="user-profile.html">Hồ sơ cá nhân</a>
+                           <a class="dropdown-item" href="social-profiles.html">Mạng xã hội</a>
+                           <a class="dropdown-item" href="my-properties.html">Bài đăng của tôi</a>
+                           <a class="dropdown-item" href="add-property.html">Thêm bài đăng</a>
                         </div>
                      </li>
                   </ul>
@@ -115,7 +121,7 @@
          <div class="container">
             <div class="row">
                <div class="col-md-12 text-center">
-                  <h1 class="mt-0 mb-3 text-white">Danh sách đơn vị thu mua</h1>
+                  <h1 class="mt-0 mb-3 text-white">Danh sách cơ sở phế liệu</h1>
                   <div class="breadcrumbs">
                      <p class="mb-0 text-white"><a class="text-white" href="#">Home</a>  /  <span class="text-success">Danh sách đơn vị thu mua</span></p>
                   </div>
